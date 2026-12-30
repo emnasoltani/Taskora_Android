@@ -1,0 +1,29 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="22dp">
+        <TextView android:id="@+id/txtFormTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Nouvelle tâche" android:textColor="@color/text_primary" android:textSize="28sp" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7dp"
+            android:text="Planifie une nouvelle étape de ta journée." android:textColor="@color/text_secondary" android:textSize="14sp"/>
+        <TextView style="@style/FormLabel" android:text="Titre de la tâche *"/>
+        <EditText android:id="@+id/edtTitle" style="@style/FormField" android:hint="Ex. Réviser le chapitre 2"
+            android:inputType="textCapSentences"/>
+        <TextView style="@style/FormLabel" android:text="Description (facultative)"/>
+        <EditText android:id="@+id/edtDescription" style="@style/FormField" android:hint="Ajoute quelques détails..."
+            android:gravity="top" android:minLines="3" android:inputType="textCapSentences|textMultiLine"/>
+        <TextView style="@style/FormLabel" android:text="Date limite *"/>
+        <EditText android:id="@+id/edtDate" style="@style/FormField" android:hint="Choisir une date"
+            android:focusable="false" android:clickable="true" android:drawableEnd="@android:drawable/ic_menu_my_calendar"/>
+        <TextView style="@style/FormLabel" android:text="Catégorie"/>
+        <Spinner android:id="@+id/spinnerCategory" android:layout_width="match_parent" android:layout_height="52dp"
+            android:background="@drawable/bg_task" android:paddingStart="12dp" android:paddingEnd="12dp"/>
+        <TextView style="@style/FormLabel" android:text="Priorité"/>
+        <Spinner android:id="@+id/spinnerPriority" android:layout_width="match_parent" android:layout_height="52dp"
+            android:background="@drawable/bg_task" android:paddingStart="12dp" android:paddingEnd="12dp"/>
+        <Button android:id="@+id/btnSave" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="26dp" android:background="@drawable/bg_button" android:text="Enregistrer la tâche"
+            android:textAllCaps="false" android:textColor="@color/white" android:textSize="16sp"/>
+    </LinearLayout>
+</ScrollView>
